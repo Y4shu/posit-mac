@@ -1,0 +1,6 @@
+{
+  "decoder": 65536,
+  "multiplier": 87136,
+  "encoder": 206653,
+  "mac_cycles": 5008
+}
