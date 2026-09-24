@@ -1,0 +1,3 @@
+# Optional tools; the golden model itself needs only Python's standard library.
+verilator==5.48.0
+pyslang==12.0.0
