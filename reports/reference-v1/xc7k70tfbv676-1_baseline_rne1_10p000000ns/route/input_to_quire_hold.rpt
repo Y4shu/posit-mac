@@ -1,0 +1,507 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Mon Dec 14 13:54:32 2026
+| Host         : NomN9m running 64-bit major release  (build 9200)
+| Command      : report_timing -from [get_cells -quiet -hierarchical -filter {IS_SEQUENTIAL && (NAME =~ a_q_reg* || NAME =~ b_q_reg* || NAME =~ valid_q_reg* || NAME =~ subtract_q_reg*)}] -to [get_cells -quiet -hierarchical -filter {IS_SEQUENTIAL && NAME =~ *quire_reg*}] -delay_type min -max_paths 10 -input_pins -file {C:/Users/Yashasvi/Desktop/VS Code/POSIT/posit-mac/reports/mac_characterize/xc7k70tfbv676-1_baseline_rne1_10p000000ns/route/input_to_quire_hold.rpt}
+| Design       : posit_mac_registered
+| Device       : 7k70t-fbv676
+| Speed File   : -1  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.315ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[238]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.557ns  (logic 0.146ns (26.230%)  route 0.411ns (73.770%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.012ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.728ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.191ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.132     1.082    core/acc/quire0
+    SLICE_X12Y128        FDRE                                         r  core/acc/quire_reg[238]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.728     0.728    core/acc/clk
+    SLICE_X12Y128        FDRE                                         r  core/acc/quire_reg[238]/C
+                         clock pessimism             -0.191     0.537    
+                         clock uncertainty            0.200     0.737    
+    SLICE_X12Y128        FDRE (Hold_fdre_C_CE)        0.030     0.767    core/acc/quire_reg[238]
+  -------------------------------------------------------------------
+                         required time                         -0.767    
+                         arrival time                           1.082    
+  -------------------------------------------------------------------
+                         slack                                  0.315    
+
+Slack (MET) :             0.315ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[239]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.557ns  (logic 0.146ns (26.230%)  route 0.411ns (73.770%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.012ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.728ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.191ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.132     1.082    core/acc/quire0
+    SLICE_X12Y128        FDRE                                         r  core/acc/quire_reg[239]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.728     0.728    core/acc/clk
+    SLICE_X12Y128        FDRE                                         r  core/acc/quire_reg[239]/C
+                         clock pessimism             -0.191     0.537    
+                         clock uncertainty            0.200     0.737    
+    SLICE_X12Y128        FDRE (Hold_fdre_C_CE)        0.030     0.767    core/acc/quire_reg[239]
+  -------------------------------------------------------------------
+                         required time                         -0.767    
+                         arrival time                           1.082    
+  -------------------------------------------------------------------
+                         slack                                  0.315    
+
+Slack (MET) :             0.374ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[228]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.613ns  (logic 0.146ns (23.798%)  route 0.467ns (76.202%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.009ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.725ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.191ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.189     1.138    core/acc/quire0
+    SLICE_X12Y126        FDRE                                         r  core/acc/quire_reg[228]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.725     0.725    core/acc/clk
+    SLICE_X12Y126        FDRE                                         r  core/acc/quire_reg[228]/C
+                         clock pessimism             -0.191     0.534    
+                         clock uncertainty            0.200     0.734    
+    SLICE_X12Y126        FDRE (Hold_fdre_C_CE)        0.030     0.764    core/acc/quire_reg[228]
+  -------------------------------------------------------------------
+                         required time                         -0.764    
+                         arrival time                           1.138    
+  -------------------------------------------------------------------
+                         slack                                  0.374    
+
+Slack (MET) :             0.374ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[229]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.613ns  (logic 0.146ns (23.798%)  route 0.467ns (76.202%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.009ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.725ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.191ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.189     1.138    core/acc/quire0
+    SLICE_X12Y126        FDRE                                         r  core/acc/quire_reg[229]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.725     0.725    core/acc/clk
+    SLICE_X12Y126        FDRE                                         r  core/acc/quire_reg[229]/C
+                         clock pessimism             -0.191     0.534    
+                         clock uncertainty            0.200     0.734    
+    SLICE_X12Y126        FDRE (Hold_fdre_C_CE)        0.030     0.764    core/acc/quire_reg[229]
+  -------------------------------------------------------------------
+                         required time                         -0.764    
+                         arrival time                           1.138    
+  -------------------------------------------------------------------
+                         slack                                  0.374    
+
+Slack (MET) :             0.380ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[232]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.620ns  (logic 0.146ns (23.547%)  route 0.474ns (76.453%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.030ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.728ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.173ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.196     1.145    core/acc/quire0
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[232]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.728     0.728    core/acc/clk
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[232]/C
+                         clock pessimism             -0.173     0.555    
+                         clock uncertainty            0.200     0.755    
+    SLICE_X11Y128        FDRE (Hold_fdre_C_CE)        0.010     0.765    core/acc/quire_reg[232]
+  -------------------------------------------------------------------
+                         required time                         -0.765    
+                         arrival time                           1.145    
+  -------------------------------------------------------------------
+                         slack                                  0.380    
+
+Slack (MET) :             0.380ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[233]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.620ns  (logic 0.146ns (23.547%)  route 0.474ns (76.453%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.030ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.728ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.173ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.196     1.145    core/acc/quire0
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[233]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.728     0.728    core/acc/clk
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[233]/C
+                         clock pessimism             -0.173     0.555    
+                         clock uncertainty            0.200     0.755    
+    SLICE_X11Y128        FDRE (Hold_fdre_C_CE)        0.010     0.765    core/acc/quire_reg[233]
+  -------------------------------------------------------------------
+                         required time                         -0.765    
+                         arrival time                           1.145    
+  -------------------------------------------------------------------
+                         slack                                  0.380    
+
+Slack (MET) :             0.380ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[242]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.620ns  (logic 0.146ns (23.547%)  route 0.474ns (76.453%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.030ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.728ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.173ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.196     1.145    core/acc/quire0
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[242]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.728     0.728    core/acc/clk
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[242]/C
+                         clock pessimism             -0.173     0.555    
+                         clock uncertainty            0.200     0.755    
+    SLICE_X11Y128        FDRE (Hold_fdre_C_CE)        0.010     0.765    core/acc/quire_reg[242]
+  -------------------------------------------------------------------
+                         required time                         -0.765    
+                         arrival time                           1.145    
+  -------------------------------------------------------------------
+                         slack                                  0.380    
+
+Slack (MET) :             0.380ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[243]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.620ns  (logic 0.146ns (23.547%)  route 0.474ns (76.453%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.030ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.728ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.173ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.196     1.145    core/acc/quire0
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[243]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.728     0.728    core/acc/clk
+    SLICE_X11Y128        FDRE                                         r  core/acc/quire_reg[243]/C
+                         clock pessimism             -0.173     0.555    
+                         clock uncertainty            0.200     0.755    
+    SLICE_X11Y128        FDRE (Hold_fdre_C_CE)        0.010     0.765    core/acc/quire_reg[243]
+  -------------------------------------------------------------------
+                         required time                         -0.765    
+                         arrival time                           1.145    
+  -------------------------------------------------------------------
+                         slack                                  0.380    
+
+Slack (MET) :             0.402ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[252]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.627ns  (logic 0.146ns (23.281%)  route 0.481ns (76.719%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.015ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.731ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.191ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.203     1.152    core/acc/quire0
+    SLICE_X13Y131        FDRE                                         r  core/acc/quire_reg[252]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.731     0.731    core/acc/clk
+    SLICE_X13Y131        FDRE                                         r  core/acc/quire_reg[252]/C
+                         clock pessimism             -0.191     0.540    
+                         clock uncertainty            0.200     0.740    
+    SLICE_X13Y131        FDRE (Hold_fdre_C_CE)        0.010     0.750    core/acc/quire_reg[252]
+  -------------------------------------------------------------------
+                         required time                         -0.750    
+                         arrival time                           1.152    
+  -------------------------------------------------------------------
+                         slack                                  0.402    
+
+Slack (MET) :             0.441ns  (arrival time - required time)
+  Source:                 valid_q_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/acc/quire_reg[248]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.682ns  (logic 0.146ns (21.398%)  route 0.536ns (78.602%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.031ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.729ns
+    Source Clock Delay      (SCD):    0.525ns
+    Clock Pessimism Removal (CPR):    0.173ns
+  Clock Uncertainty:      0.200ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE + UU
+    Total System Jitter     (TSJ):    0.000ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+    User Uncertainty         (UU):    0.200ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.525     0.525    clk
+    SLICE_X12Y129        FDRE                                         r  valid_q_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y129        FDRE (Prop_fdre_C_Q)         0.118     0.643 r  valid_q_reg/Q
+                         net (fo=2, routed)           0.279     0.922    core/acc/valid
+    SLICE_X12Y129                                                     r  core/acc/quire[254]_i_2/I0
+    SLICE_X12Y129        LUT2 (Prop_lut2_I0_O)        0.028     0.950 r  core/acc/quire[254]_i_2/O
+                         net (fo=276, routed)         0.258     1.207    core/acc/quire0
+    SLICE_X9Y129         FDRE                                         r  core/acc/quire_reg[248]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=327, unset)          0.729     0.729    core/acc/clk
+    SLICE_X9Y129         FDRE                                         r  core/acc/quire_reg[248]/C
+                         clock pessimism             -0.173     0.556    
+                         clock uncertainty            0.200     0.756    
+    SLICE_X9Y129         FDRE (Hold_fdre_C_CE)        0.010     0.766    core/acc/quire_reg[248]
+  -------------------------------------------------------------------
+                         required time                         -0.766    
+                         arrival time                           1.207    
+  -------------------------------------------------------------------
+                         slack                                  0.441    
+
+
+
+
