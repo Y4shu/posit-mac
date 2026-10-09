@@ -1,0 +1,16 @@
+Vivado: 2024.1
+Actual part: xc7k70tfbv676-1
+Requested part: xc7k70tfbv676-1
+Top: posit_mac_registered
+SEGMENTED=0 NUMERIC_RNE=1
+Clock period ns: 10.000
+Requested period ns: 10.000
+Stage: synth
+Worst setup slack ns: -24.776
+Worst hold slack ns: -0.373
+DSP mapping: automatic
+Interface: OOC, I/O max=10% of period, min=0 ns, uncertainty=0.2 ns
+OOC clock source assumption: BUFGCTRL_X0Y0
+Latency: request N, quire update N+1, result/out_valid N+2
+Clear/reset: synchronous, immediate flush of pending operations
+Completion records flow progress; inspect setup, hold, check_timing and route status.
