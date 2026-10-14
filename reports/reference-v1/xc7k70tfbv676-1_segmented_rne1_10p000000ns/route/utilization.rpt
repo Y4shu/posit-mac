@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Mon Dec 14 16:27:30 2026
+| Host         : NomN9m running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file {C:/Users/Yashasvi/Desktop/VS Code/POSIT/posit-mac/reports/mac_characterize/xc7k70tfbv676-1_segmented_rne1_10p000000ns/route/utilization.rpt}
+| Design       : posit_mac_registered
+| Device       : xc7k70tfbv676-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+-------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|         Instance         |       Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------+-------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| posit_mac_registered     |             (top) |       9126 |       9126 |       0 |    0 | 326 |      0 |      0 |          0 |
+|   (posit_mac_registered) |             (top) |          1 |          1 |       0 |    0 |  54 |      0 |      0 |          0 |
+|   core                   |         posit_mac |       9126 |       9126 |       0 |    0 | 272 |      0 |      0 |          0 |
+|     acc                  | quire_accumulator |       6971 |       6971 |       0 |    0 | 272 |      0 |      0 |          0 |
+|     enc                  |      posit_encode |        779 |        779 |       0 |    0 |   0 |      0 |      0 |          0 |
+|     prod                 |     posit_product |       1379 |       1379 |       0 |    0 |   0 |      0 |      0 |          0 |
+|       da                 |      posit_decode |        880 |        880 |       0 |    0 |   0 |      0 |      0 |          0 |
+|       db                 |    posit_decode_0 |        342 |        342 |       0 |    0 |   0 |      0 |      0 |          0 |
+|       mult               |  significand_mult |        164 |        164 |       0 |    0 |   0 |      0 |      0 |          0 |
++--------------------------+-------------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
