@@ -1,0 +1,17 @@
+test_fused_cancellation_preserves_small_term (test_model.ArithmeticTests.test_fused_cancellation_preserves_small_term) ... ok
+test_identities_for_all_encodings (test_model.ArithmeticTests.test_identities_for_all_encodings) ... ok
+test_product_grid_and_segment_proof (test_model.ArithmeticTests.test_product_grid_and_segment_proof) ... ok
+test_quire_control_nar_and_overflow (test_model.ArithmeticTests.test_quire_control_nar_and_overflow) ... ok
+test_random_dot_exact_fraction (test_model.ArithmeticTests.test_random_dot_exact_fraction) ... ok
+test_all_encodings_against_direct_signed_formula (test_model.DecoderTests.test_all_encodings_against_direct_signed_formula) ... ok
+test_bad_input (test_model.DecoderTests.test_bad_input) ... ok
+test_directed (test_model.DecoderTests.test_directed) ... ok
+test_monotone (test_model.DecoderTests.test_monotone) ... ok
+test_every_positive_rounding_boundary_both_modes (test_model.EncoderTests.test_every_positive_rounding_boundary_both_modes) ... ok
+test_exhaustive_roundtrip_both_modes (test_model.EncoderTests.test_exhaustive_roundtrip_both_modes) ... ok
+test_extremes_and_mode_difference (test_model.EncoderTests.test_extremes_and_mode_difference) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 10.105s
+
+OK

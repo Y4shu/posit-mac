@@ -1,0 +1,123 @@
+  in instance: tb_all.decoder
+rtl/posit_decode.sv:33:15: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+        e=e|((int'(magnitude)>>cursor)&1);
+              ^~~~~~~~~~~~~~~
+  in instance: tb_all.decoder
+rtl/posit_decode.sv:41:30: warning: implicit conversion changes signedness from 'logic signed[1:0]' to 'logic[1:0]' [-Wsign-conversion]
+    regime_k=5'(k); exponent=2'(e); fraction_width=4'(f);
+                            ~^~~~~
+  in instance: tb_all.decoder
+rtl/posit_decode.sv:41:52: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+    regime_k=5'(k); exponent=2'(e); fraction_width=4'(f);
+                                                  ~^~~~~
+  in instance: tb_all.decoder
+rtl/posit_decode.sv:42:34: warning: implicit conversion changes signedness from 'logic signed[11:0]' to 'logic[11:0]' [-Wsign-conversion]
+    scale=7'(4*k+e); significand=12'(m);
+                                ~^~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:14:34: warning: output port 'regime_k' is explicitly connected to nothing [-Wempty-output-connection]
+    .scale(ea),.significand(ma),.regime_k(),.exponent(),.fraction_width());
+                                 ^~~~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:14:46: warning: output port 'exponent' is explicitly connected to nothing [-Wempty-output-connection]
+    .scale(ea),.significand(ma),.regime_k(),.exponent(),.fraction_width());
+                                             ^~~~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:14:58: warning: output port 'fraction_width' is explicitly connected to nothing [-Wempty-output-connection]
+    .scale(ea),.significand(ma),.regime_k(),.exponent(),.fraction_width());
+                                                         ^~~~~~~~~~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:16:34: warning: output port 'regime_k' is explicitly connected to nothing [-Wempty-output-connection]
+    .scale(eb),.significand(mb),.regime_k(),.exponent(),.fraction_width());
+                                 ^~~~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:16:46: warning: output port 'exponent' is explicitly connected to nothing [-Wempty-output-connection]
+    .scale(eb),.significand(mb),.regime_k(),.exponent(),.fraction_width());
+                                             ^~~~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:16:58: warning: output port 'fraction_width' is explicitly connected to nothing [-Wempty-output-connection]
+    .scale(eb),.significand(mb),.regime_k(),.exponent(),.fraction_width());
+                                                         ^~~~~~~~~~~~~~
+  in 2 instances, e.g. tb_all.mul1.prod
+rtl/posit_product.sv:20:24: warning: implicit conversion changes signedness from 'logic[7:0]' to 'logic signed[7:0]' [-Wsign-conversion]
+  assign product_scale={ea[6],ea}+{eb[6],eb};
+                      ~^~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. tb_all.mul2.enc
+rtl/posit_encode.sv:33:38: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+        if (cursor>=0) begin ee=ee|((c>>cursor)&1);cursor=cursor-1;end
+                                     ^
+  in 2 instances, e.g. tb_all.mul2.enc
+rtl/posit_encode.sv:38:12: warning: implicit conversion changes signedness from 'logic signed[255:0]' to 'logic[255:0]' [-Wsign-conversion]
+      wide=256'(mm);
+          ~^~~~~~~~
+  in 2 instances, e.g. tb_all.mul2.enc
+rtl/posit_encode.sv:57:42: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+      else if (i==run+1) stream[319-i]=((e>>1)&1)!=0;
+                                         ^
+  in instance: tb_all.g_mac[0].dut.acc
+rtl/quire_accumulator.sv:27:19: warning: implicit conversion changes signedness from 'logic[255:0]' to 'logic signed[255:0]' [-Wsign-conversion]
+      else quire<=sum[255:0];
+                ~~^~~~~~~~~~
+  in 4 instances, e.g. tb_all.g_mac[3].dut
+rtl/posit_mac.sv:27:39: warning: implicit conversion changes signedness from 'logic signed[255:0]' to 'logic[255:0]' [-Wsign-conversion]
+  assign quire_magnitude=quire[255]?(~quire+256'd1):quire;
+                                      ^~~~~~
+  in 4 instances, e.g. tb_all.g_mac[3].dut
+rtl/posit_mac.sv:27:53: warning: implicit conversion changes signedness from 'logic signed[255:0]' to 'logic[255:0]' [-Wsign-conversion]
+  assign quire_magnitude=quire[255]?(~quire+256'd1):quire;
+                                   ~                ^~~~~
+  in 2 instances, e.g. tb_all.reg1
+rtl/posit_mult_registered.sv:15:43: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+    .a(a_q),.b(b_q),.result(comb_result),.segment_en());
+                                          ^~~~~~~~~~
+tb/tb_all.sv:13:84: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+  posit_multiplier #(.SEGMENTED(0),.NUMERIC_RNE(1)) mul0 (.a(a),.b(b),.result(m0),.segment_en());
+                                                                                   ^~~~~~~~~~
+tb/tb_all.sv:14:84: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+  posit_multiplier #(.SEGMENTED(1),.NUMERIC_RNE(1)) mul1 (.a(a),.b(b),.result(m1),.segment_en());
+                                                                                   ^~~~~~~~~~
+tb/tb_all.sv:15:84: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+  posit_multiplier #(.SEGMENTED(0),.NUMERIC_RNE(0)) mul2 (.a(a),.b(b),.result(m2),.segment_en());
+                                                                                   ^~~~~~~~~~
+tb/tb_all.sv:16:84: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+  posit_multiplier #(.SEGMENTED(1),.NUMERIC_RNE(0)) mul3 (.a(a),.b(b),.result(m3),.segment_en());
+                                                                                   ^~~~~~~~~~
+tb/tb_all.sv:22:73: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+    .is_nar(p_nar),.significand_product(p_sig),.product_scale(p_scale),.segment_en());
+                                                                        ^~~~~~~~~~
+tb/tb_all.sv:41:80: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+      .a(ma),.b(mb),.result(mr[j]),.quire(mq[j]),.nar(mn[j]),.overflow(mo[j]),.segment_en());
+                                                                               ^~~~~~~~~~
+tb/tb_all.sv:107:18: warning: comparison of differently signed types ('logic signed[255:0]' and 'logic[255:0]') [-Wsign-compare]
+        if (mq[j]!==eq || mn[j]!==en || mo[j]!==eov || mr[j]!==((j<2)?ex0:ex1))
+            ~~~~~^~~~~
+tb/tb_all.sv:116:53: warning: implicit conversion changes signedness from 'logic signed[0:0]' to 'logic' [-Wsign-conversion]
+      @(negedge clk);acc_rst=0;acc_valid=1;acc_sign=1'(j);acc_mag={1'b0,{255{1'b1}}};
+                                                   ~^~~~~
+tb/tb_all.sv:121:39: warning: comparison of differently signed types ('logic signed[255:0]' and 'bit[255:0]') [-Wsign-compare]
+      if (!acc_nar || !acc_ov || acc_q!=={1'b1,255'b0}) $fatal(1,"overflow missed");
+                                 ~~~~~^~~~~~~~~~~~~~~~
+tb/tb_power_mac.sv:18:78: warning: output port 'segment_en' is explicitly connected to nothing [-Wempty-output-connection]
+    .a(a),.b(b),.result(result),.quire(quire),.nar(nar),.overflow(overflow),.segment_en());
+                                                                             ^~~~~~~~~~
+tb/tb_segmented.sv:13:20: warning: implicit conversion changes signedness from 'logic signed[11:0]' to 'logic[11:0]' [-Wsign-conversion]
+        active=1;a=12'(aa);b=12'(bb);expected=24'(aa*bb);#1;
+                  ~^~~~~~~
+tb/tb_segmented.sv:13:30: warning: implicit conversion changes signedness from 'logic signed[11:0]' to 'logic[11:0]' [-Wsign-conversion]
+        active=1;a=12'(aa);b=12'(bb);expected=24'(aa*bb);#1;
+                            ~^~~~~~~
+tb/tb_segmented.sv:13:47: warning: implicit conversion changes signedness from 'logic signed[23:0]' to 'logic[23:0]' [-Wsign-conversion]
+        active=1;a=12'(aa);b=12'(bb);expected=24'(aa*bb);#1;
+                                             ~^~~~~~~~~~
+tb/tb_segmented.sv:14:24: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+        expected_en={((aa>>6)!=0&&(bb>>6)!=0),((aa>>6)!=0&&(bb&63)!=0),
+                       ^~
+tb/tb_segmented.sv:14:36: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+        expected_en={((aa>>6)!=0&&(bb>>6)!=0),((aa>>6)!=0&&(bb&63)!=0),
+                                   ^~
+tb/tb_segmented.sv:14:49: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+        expected_en={((aa>>6)!=0&&(bb>>6)!=0),((aa>>6)!=0&&(bb&63)!=0),
+                                                ^~
+tb/tb_segmented.sv:15:36: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+                     ((aa&63)!=0&&(bb>>6)!=0),((aa&63)!=0&&(bb&63)!=0)};
+                                   ^~

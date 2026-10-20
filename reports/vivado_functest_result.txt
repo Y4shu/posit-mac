@@ -1,0 +1,15 @@
+Tool: Vivado 2024.1 / XSim
+Testbench: tb_all
+Simulation type: Behavioral RTL
+Simulation project part: xc7k70tfbv676-1
+
+Console output:
+PASS decoder 65536
+PASS encoder 206653 both rounding modes
+PASS multiplier 87136 baseline/segmented, both modes, exact alignment
+PASS MAC 5008 cycles four configurations
+PASS quire signed overflow, reserved NaR, sticky flags, clear priority
+PASS registered multiplier 87136 transactions including invalid cycles and flush
+ALL RTL TESTS PASSED
+$finish called at time : 1280906 ns : File "C:/Users/Yashasvi/Desktop/VS Code/POSIT/posit-mac/tb/tb_all.sv" Line 150
+run: Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 1706.219 ; gain = 54.090

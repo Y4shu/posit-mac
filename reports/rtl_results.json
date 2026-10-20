@@ -1,0 +1,53 @@
+{
+  "commands": [
+    [
+      "/workspace/scratch/622a0c56b2c9/.tools/verilator/bin/verilator",
+      "--binary",
+      "--timing",
+      "--assert",
+      "-Wall",
+      "-Wno-PINCONNECTEMPTY",
+      "-Wno-UNUSEDPARAM",
+      "-Wno-UNUSEDSIGNAL",
+      "-CFLAGS",
+      "-std=c++20",
+      "-MAKEFLAGS",
+      "CFG_CXXFLAGS_PCH_I=-include",
+      "--top-module",
+      "tb_segmented",
+      "-j",
+      "2",
+      "--Mdir",
+      "/workspace/scratch/622a0c56b2c9/posit-mac/build/tb_segmented",
+      "-f",
+      "rtl/files.f",
+      "tb/tb_segmented.sv"
+    ],
+    [
+      "/workspace/scratch/622a0c56b2c9/.tools/verilator/bin/verilator",
+      "--binary",
+      "--timing",
+      "--assert",
+      "-Wall",
+      "-Wno-PINCONNECTEMPTY",
+      "-Wno-UNUSEDPARAM",
+      "-Wno-UNUSEDSIGNAL",
+      "-CFLAGS",
+      "-std=c++20",
+      "-MAKEFLAGS",
+      "CFG_CXXFLAGS_PCH_I=-include",
+      "--top-module",
+      "tb_all",
+      "-j",
+      "2",
+      "--Mdir",
+      "/workspace/scratch/622a0c56b2c9/posit-mac/build/tb_all",
+      "-f",
+      "rtl/files.f",
+      "tb/tb_all.sv"
+    ]
+  ],
+  "elapsed_seconds": 34.66,
+  "passed": true,
+  "output": "PASS segmented raw products 16777216 plus inactive case\n- tb/tb_segmented.sv:22: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 17ms; walltime 1.801 s; speed 9.320 ms/s\n- Verilator: cpu 1.800 s on 1 threads; allocated 0 MB\n\nPASS decoder 65536\nPASS encoder 206653 both rounding modes\nPASS multiplier 87136 baseline/segmented, both modes, exact alignment\nPASS MAC 5008 cycles four configurations\nPASS quire signed overflow, reserved NaR, sticky flags, clear priority\nPASS registered multiplier 87136 transactions including invalid cycles and flush\nALL RTL TESTS PASSED\n- tb/tb_all.sv:150: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 16.565 s; speed 77.344 us/s\n- Verilator: cpu 16.561 s on 1 threads; allocated 0 MB\n"
+}

@@ -1,0 +1,80 @@
+{
+  "functional_simulation": {
+    "passed": true,
+    "cycles_per_configuration": 851,
+    "configurations": 4,
+    "commands": [
+      [
+        "/workspace/scratch/622a0c56b2c9/tooldeps/verilator/bin/verilator",
+        "--binary",
+        "--timing",
+        "--assert",
+        "-Wall",
+        "-Wno-PINCONNECTEMPTY",
+        "-Wno-UNUSEDPARAM",
+        "-Wno-UNUSEDSIGNAL",
+        "-CFLAGS",
+        "-std=c++20",
+        "-MAKEFLAGS",
+        "CFG_CXXFLAGS_PCH_I=-include",
+        "--top-module",
+        "tb_mac_registered",
+        "-j",
+        "2",
+        "--Mdir",
+        "/workspace/scratch/622a0c56b2c9/work/posit-mac/build/tb_mac_registered",
+        "-f",
+        "rtl/files.f",
+        "tb/tb_mac_registered.sv"
+      ],
+      [
+        "/workspace/scratch/622a0c56b2c9/work/posit-mac/build/tb_mac_registered/Vtb_mac_registered",
+        "+VECTORS=/workspace/scratch/622a0c56b2c9/work/posit-mac/vectors/mac_registered_vectors.txt"
+      ]
+    ],
+    "output": "PASS registered MAC: 851 cycles, baseline/segmented, both rounding modes\nPASS accumulator: positive/negative overflow and sticky flags\nMAC REGISTERED TESTS PASSED\n- tb/tb_mac_registered.sv:93: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.54\n- Verilator: $finish at 9us; walltime 0.008 s; speed 1.016 ms/s\n- Verilator: cpu 0.008 s on 1 threads; allocated 2 MB\n",
+    "scope": "Functional simulation; no FPGA timing measurement."
+  },
+  "reference_model_unittests": {
+    "passed": true,
+    "tests": 12
+  },
+  "tcl_flow_unittests": {
+    "passed": true,
+    "tests": 5,
+    "uses_command_doubles": true,
+    "file_list_space_handling_verified": true,
+    "checkpoint_report_recovery_verified": true
+  },
+  "independent_elaboration": {
+    "tool": "pyslang",
+    "version": "12.2.0",
+    "errors": 0
+  },
+  "vivado_synthesis_and_routing": {
+    "run": false,
+    "reason": "Vivado is not installed in this environment."
+  },
+  "changes_to_existing_files": [
+    "rtl/files.f"
+  ],
+  "arithmetic_core_modified": false,
+  "xsim_regression_observed": {
+    "passed": true,
+    "cycles_per_configuration": 851,
+    "configurations": 4,
+    "source": "Pasted text(2).txt"
+  },
+  "synthesis_file_read_fix": {
+    "read_verilog": "explicit Tcl file list",
+    "read_xdc": "explicit Tcl file list",
+    "vivado_rerun_pending": true
+  },
+  "baseline_vivado_synthesis_observed": {
+    "completed": true,
+    "checkpoint_saved": true,
+    "source": "Pasted text(3).txt",
+    "reports_completed": false,
+    "failure": "Unsupported redirect command in report helper; replaced with check_timing -file."
+  }
+}

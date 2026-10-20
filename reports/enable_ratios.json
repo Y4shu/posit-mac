@@ -1,0 +1,65 @@
+{
+  "warning": "Enable ratios are not measured switching activity or power.",
+  "workloads": {
+    "power_idle_rich": {
+      "cycles": 10000,
+      "enabled_cycles_LL_LH_HL_HH": [
+        2179,
+        2322,
+        2341,
+        2500
+      ],
+      "enable_fraction_LL_LH_HL_HH": [
+        0.2179,
+        0.2322,
+        0.2341,
+        0.25
+      ]
+    },
+    "power_low_precision": {
+      "cycles": 10000,
+      "enabled_cycles_LL_LH_HL_HH": [
+        0,
+        0,
+        0,
+        10000
+      ],
+      "enable_fraction_LL_LH_HL_HH": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "power_near_one": {
+      "cycles": 10000,
+      "enabled_cycles_LL_LH_HL_HH": [
+        9692,
+        9846,
+        9839,
+        10000
+      ],
+      "enable_fraction_LL_LH_HL_HH": [
+        0.9692,
+        0.9846,
+        0.9839,
+        1.0
+      ]
+    },
+    "power_uniform": {
+      "cycles": 10000,
+      "enabled_cycles_LL_LH_HL_HH": [
+        8761,
+        9375,
+        9351,
+        10000
+      ],
+      "enable_fraction_LL_LH_HL_HH": [
+        0.8761,
+        0.9375,
+        0.9351,
+        1.0
+      ]
+    }
+  }
+}

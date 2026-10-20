@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "segmented": 0,
+      "numeric_rne": 0,
+      "workload": "uniform",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.059 s; speed 17.024 ms/s\n- Verilator: cpu 0.059 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 0,
+      "workload": "near_one",
+      "output": "MAC POWER WORKLOAD PASSED 6438 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 646us; walltime 0.041 s; speed 15.891 ms/s\n- Verilator: cpu 0.041 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 0,
+      "workload": "low_precision",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.060 s; speed 16.805 ms/s\n- Verilator: cpu 0.060 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 0,
+      "workload": "idle_rich",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.058 s; speed 17.130 ms/s\n- Verilator: cpu 0.058 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 1,
+      "workload": "uniform",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.062 s; speed 16.047 ms/s\n- Verilator: cpu 0.062 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 1,
+      "workload": "near_one",
+      "output": "MAC POWER WORKLOAD PASSED 6438 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 646us; walltime 0.042 s; speed 15.293 ms/s\n- Verilator: cpu 0.042 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 1,
+      "workload": "low_precision",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.067 s; speed 15.012 ms/s\n- Verilator: cpu 0.067 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 0,
+      "numeric_rne": 1,
+      "workload": "idle_rich",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.062 s; speed 16.106 ms/s\n- Verilator: cpu 0.062 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 0,
+      "workload": "uniform",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.063 s; speed 15.816 ms/s\n- Verilator: cpu 0.063 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 0,
+      "workload": "near_one",
+      "output": "MAC POWER WORKLOAD PASSED 6438 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 646us; walltime 0.039 s; speed 16.440 ms/s\n- Verilator: cpu 0.039 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 0,
+      "workload": "low_precision",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.061 s; speed 16.547 ms/s\n- Verilator: cpu 0.061 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 0,
+      "workload": "idle_rich",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.058 s; speed 17.351 ms/s\n- Verilator: cpu 0.058 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 1,
+      "workload": "uniform",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.067 s; speed 14.946 ms/s\n- Verilator: cpu 0.067 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 1,
+      "workload": "near_one",
+      "output": "MAC POWER WORKLOAD PASSED 6438 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 646us; walltime 0.038 s; speed 17.228 ms/s\n- Verilator: cpu 0.037 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 1,
+      "workload": "low_precision",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.063 s; speed 15.999 ms/s\n- Verilator: cpu 0.063 s on 1 threads; allocated 0 MB\n"
+    },
+    {
+      "segmented": 1,
+      "numeric_rne": 1,
+      "workload": "idle_rich",
+      "output": "MAC POWER WORKLOAD PASSED 10000 cycles\n- tb/tb_power_mac.sv:45: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 1ms; walltime 0.058 s; speed 17.263 ms/s\n- Verilator: cpu 0.058 s on 1 threads; allocated 0 MB\n"
+    }
+  ]
+}

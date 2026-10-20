@@ -1,0 +1,189 @@
+{
+  "timestamp_utc": "2026-10-23T16:40:37.001628+00:00",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "returncode": 0,
+  "passed": true,
+  "files": [
+    {
+      "path": "model/__init__.py",
+      "sha256": "350180200c64fc941b63ee5726ff23a8ba1188e0193bdbf8ce63c78e8bac701d"
+    },
+    {
+      "path": "model/posit.py",
+      "sha256": "999bb009c9ed91cf571ea4a8c4d2b9d6ccd03b8876d19ee4168e9daf02f616ba"
+    },
+    {
+      "path": "rtl/files.f",
+      "sha256": "6ef3bbb7c935f2f96cce862221a7c0956a145ae67048eb6bf39c79e81503d9b5"
+    },
+    {
+      "path": "rtl/posit_decode.sv",
+      "sha256": "d92316a5063fccdc7a6af54d7b390dedc425f699ed3dbf0185709444748c57ab"
+    },
+    {
+      "path": "rtl/posit_encode.sv",
+      "sha256": "c33b74125be1a3d427416965b24351a022faff213225cc45cdfec0543522044c"
+    },
+    {
+      "path": "rtl/posit_mac.sv",
+      "sha256": "d8568082c8a84a1523e9be84f3490e94d80e6a0f5e537e968a1033e9f640f629"
+    },
+    {
+      "path": "rtl/posit_mult_registered.sv",
+      "sha256": "0e882e985a3a0e0dae4cab264ec664b5336cf7a964491c14ca71c32fe0374782"
+    },
+    {
+      "path": "rtl/posit_multiplier.sv",
+      "sha256": "b65a95880bd543cd1f28ead8612574ac61921534026139a8490980e071e3827b"
+    },
+    {
+      "path": "rtl/posit_pkg.sv",
+      "sha256": "93d9890f567c2a627fd899f21eed3dc421f07e10da22f2ed937f00c68b49957d"
+    },
+    {
+      "path": "rtl/posit_product.sv",
+      "sha256": "a7644968b07a77346a98e5807d431925a4c06b7565fac6591c41a57d1837de77"
+    },
+    {
+      "path": "rtl/product_align.sv",
+      "sha256": "87e8e7e4847e6c49730df6945458f3d9731d7914e86f59df3937b3cd363e4f94"
+    },
+    {
+      "path": "rtl/quire_accumulator.sv",
+      "sha256": "836b93f59335df4bb791c6345444e48f7cdc66700d23a82e23f743fd841ed74d"
+    },
+    {
+      "path": "rtl/round_rne.sv",
+      "sha256": "296407d76ed71b3229ec4776dfe3471dc672ff5076c48e0f77922d7ceddfaf66"
+    },
+    {
+      "path": "rtl/segment_enable.sv",
+      "sha256": "5f080199031e712df3aa925a822628d87646168f3cc614829d5aa03c311d187d"
+    },
+    {
+      "path": "rtl/significand_mult.sv",
+      "sha256": "0d4fcfd8ed1718cc48286d586fe785fa5deafb8e4b17ec8d242953f06152cb55"
+    },
+    {
+      "path": "tb/tb_all.sv",
+      "sha256": "7efc3cb173d3ea2378ce208ad055a65877b51715b3b2c716431fd59188d734f9"
+    },
+    {
+      "path": "tb/tb_power.sv",
+      "sha256": "222518ab38401c91f5ad1c31886e6ae7d8021091a88465d012d27ac717e30c51"
+    },
+    {
+      "path": "tb/tb_power_mac.sv",
+      "sha256": "dc227cc8d3a0f50f9515cddb3aa09142b31ce1c22c01b42ba5beccf99d7a1465"
+    },
+    {
+      "path": "tb/tb_segmented.sv",
+      "sha256": "678e68358576f4f8eb7f4b5141567f058f07c73842327eb2a22945e19f2fad6f"
+    },
+    {
+      "path": "tests/test_model.py",
+      "sha256": "ab69cf53cd203d93220bde236b57f7fda6d293d9dff7e2affc8527cd78def5a0"
+    },
+    {
+      "path": "scripts/activity_summary.py",
+      "sha256": "5fac0c0d71bea84e11936e22602e71197a86b4dd8dc4b7c554898c89913f1f11"
+    },
+    {
+      "path": "scripts/evidence.py",
+      "sha256": "5a3c7d3a0f6ffa0f750ac5dd90da5073859891015f28362dd9566e1d6a21bd34"
+    },
+    {
+      "path": "scripts/generate_vectors.py",
+      "sha256": "111253c34e432190f319ebe4a6f4d773ed9bfedb585f27b6702e9cac42497f17"
+    },
+    {
+      "path": "scripts/generate_workloads.py",
+      "sha256": "b84fcd2c8c394b9a4edb4a2f0e3843e68ea7c1806932d505123a8d589e83a237"
+    },
+    {
+      "path": "scripts/lint_slang.py",
+      "sha256": "9545a0c1f57a62c52074e314789def2fabe0ff81955fb7527973e05497140deb"
+    },
+    {
+      "path": "scripts/run_rtl.py",
+      "sha256": "535276f5aa79b23d1f855c88ab2f819bd401d1074619af2badf133162678505c"
+    },
+    {
+      "path": "scripts/test_power_tb.py",
+      "sha256": "0f7cbc67c52fe04371097a7e64b2dfb9eeda594a80234d8bffa44393f3e81755"
+    },
+    {
+      "path": "vectors/README.md",
+      "sha256": "fb4c0fe4843a656753bd51ad13d8c8a94025232524bd270840fc0d4f4d788eac"
+    },
+    {
+      "path": "vectors/counts.json",
+      "sha256": "f0582bd4c7e643b74dc3bcee673a8e97398aa75d292605627b8e5219a67487fc"
+    },
+    {
+      "path": "vectors/decode.txt",
+      "sha256": "b7eca57312faee99978ac9cc0e974257bfb445ad4f3c077b8ef9a9ebc47e00d1"
+    },
+    {
+      "path": "vectors/encode.txt",
+      "sha256": "c89f1d195855b5320a9be78ee084777e27cbc29df44742b41ef91fd87812d276"
+    },
+    {
+      "path": "vectors/mac.txt",
+      "sha256": "4c27dd089c31dedd6b3b0985b1341c540c8a58040a4ba6fd797fbbf9c9951f39"
+    },
+    {
+      "path": "vectors/multiply.txt",
+      "sha256": "6f51d0c501de9ce8ba423d66d988fa73ba51c2c6d147c699c146b70a6176eb57"
+    },
+    {
+      "path": "vectors/power_idle_rich.txt",
+      "sha256": "1eca2ca0f2793c628907020478cdbb6364d27d43ccbb2155eb3f3dae7feed1c2"
+    },
+    {
+      "path": "vectors/power_low_precision.txt",
+      "sha256": "976de53b074e172eac064087f89181db1daf97b1050195a78657dfa032d9dd7b"
+    },
+    {
+      "path": "vectors/power_mac_idle_rich.txt",
+      "sha256": "6e2748248e49790264662c81156d02e5449be65dbcbe1178546437d69bc7f645"
+    },
+    {
+      "path": "vectors/power_mac_low_precision.txt",
+      "sha256": "118294ee580144358f4feafa781028479aea4fb23888d91dbfbb15b3cf3f6ea9"
+    },
+    {
+      "path": "vectors/power_mac_near_one.txt",
+      "sha256": "534f34e0327da97ebe4eab9fbe7dcacf43e932454c1816633c25c4d9a414e29a"
+    },
+    {
+      "path": "vectors/power_mac_uniform.txt",
+      "sha256": "8befc492b01f793b44dbc97635905cb89b6c5ade873c8a6145fda3b467a89667"
+    },
+    {
+      "path": "vectors/power_near_one.txt",
+      "sha256": "d9296599fdc650a750e0fdbe2ba2c6ec73b2f4ad2d97eb2478a8a617c1da0387"
+    },
+    {
+      "path": "vectors/power_uniform.txt",
+      "sha256": "1b4cd13a1561f1c85848d6a86788e8d8b666a329fc7b38f18457931b1dac174b"
+    },
+    {
+      "path": "vectors/workloads.json",
+      "sha256": "f39198c49a046f066d124721fbb2196bca5fdc6bdb85e8278f6fa45b74d70609"
+    },
+    {
+      "path": "vivado/evaluate.tcl",
+      "sha256": "7a29214cff567082d02fa6f7de47c39d318758e1d0d284431c47d3c4381b4b82"
+    },
+    {
+      "path": "vivado/simulate.tcl",
+      "sha256": "d1c5ddb8edb479a3171b1de81bff1b8b543468b8dcc7ed76a0121c1ec9f16d14"
+    },
+    {
+      "path": "vivado/synth_mac.tcl",
+      "sha256": "ceed28629167856005b7cf90bac345dd2c9b6ce4d98be781fe1ffe9c9f541521"
+    }
+  ]
+}
