@@ -1,0 +1,38 @@
+{
+  "functional_regression": {
+    "passed": true,
+    "counts": {
+      "decode.txt": 65536,
+      "encode.txt": 206653,
+      "mac.txt": 2159,
+      "terms.txt": 2015
+    },
+    "mac_configurations": 4,
+    "request_to_quire_cycles": 5,
+    "request_to_result_cycles": 14,
+    "output": "PASS signed-term accumulator: 2015 cases\nPASS pipelined MAC: 2159 cycles, four configurations, all flush positions\nPASS fast decoder: 65536 encodings\nPASS pipelined encoder: 206653 cases, both rounding modes\nPASS converter overflow flags and clear flushing\nMAC PIPELINE V2 TESTS PASSED\n- tb/pipeline/tb_mac_pipeline.sv:201: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.54\n- Verilator: $finish at 2ms; walltime 1.548 s; speed 1.336 ms/s\n- Verilator: cpu 1.520 s on 1 threads; allocated 2 MB\n",
+    "scope": "Functional simulation; timing closure is unmeasured."
+  },
+  "independent_elaboration": {
+    "tool": "pyslang",
+    "version": "12.2.0",
+    "errors": 0
+  },
+  "vivado_script_unit_tests": {
+    "passed": true,
+    "tests": 6,
+    "uses_command_doubles": true
+  },
+  "reference_source_files_changed": [],
+  "vivado_execution": {
+    "run": false,
+    "timing_measured": false,
+    "achieved_frequency_mhz": null
+  },
+  "cycle_contract": {
+    "quire_update": 5,
+    "result": 14,
+    "initiation_interval_cycles": 1,
+    "flush": "Synchronous reset or clear cancels all pending requests and responses."
+  }
+}
