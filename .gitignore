@@ -1,0 +1,40 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Vivado and simulator build products
+build/
+.Xil/
+*.jou
+*.log
+*.dcp
+*.wdb
+*.wcfg
+*.vcd
+*.saif
+*.bit
+
+# Delivery archives and machine-local files
+*.zip
+repository.bundle
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal setup, learning and interview guides
+/docs/github-setup.md
+/docs/learning-guide.md
+/docs/interview-guide.md
+/docs/START_HERE.md
+
+# Personal progress tracking and session notes
+/local-notes/
+/session-logs/
+/docs/private/
+
+# Review handoffs and teaching packets
+/POSIT_PATHS_EXPLAINED*.md
+/kintex-next-steps*.md
